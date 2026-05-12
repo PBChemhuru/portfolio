@@ -1,0 +1,32 @@
+<div class="appshell">
+  <div class="background-wrapper">
+    <div class="grid-overlay"></div>
+
+    <div class="ambient-glow ambient-glow-1"></div>
+    <div class="ambient-glow ambient-glow-2"></div>
+
+    <div class="noise-texture"></div>
+  </div>
+  <div class="scroll-progress"></div>
+  <app-navbar></app-navbar>
+
+  <main class="main-content">
+    <div class="bg-grid"></div>
+    <div class="cursor-glow"></div>
+
+    <!-- Hero -->
+    <app-hero></app-hero>
+    <!-- Featured Projects -->
+    <app-projects></app-projects>
+    <!-- Skills -->
+    <app-skills></app-skills>
+    <!-- Experience -->
+    <app-experience></app-experience>
+    <!-- Contact -->
+    <app-contact></app-contact>
+  </main>
+
+  <!-- Footer -->
+  <app-footer></app-footer>
+  <button class="scroll-top show" [class.show]="showScrollTop" (click)="scrollToTop()">↑</button>
+</div>

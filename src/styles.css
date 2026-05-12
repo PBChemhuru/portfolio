@@ -1,1 +1,57 @@
-/* You can add global styles to this file, and also import other style files */
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   DESIGN TOKENS
+========================= */
+
+:root {
+  --bg: #050816;
+  --surface: #0b1224;
+  --surface-light: #111c34;
+  --border: #1e2b4a;
+
+  --primary: #4da3ff;
+  --primary-light: #72b8ff;
+  --cyan: #7ee7ff;
+
+  --text: #f5f9ff;
+  --text-secondary: #a8b3c7;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+.section {
+  padding: 120px 8%;
+}
+
+.section-heading {
+  margin-bottom: 60px;
+}
+
+.section-heading span {
+  color: var(--primary);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 3rem;
+  margin-top: 14px;
+}

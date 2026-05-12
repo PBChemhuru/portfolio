@@ -1,0 +1,80 @@
+<section class="section">
+
+  <!-- Header -->
+  <div class="section-heading">
+    <span>ALL WORK</span>
+    <h2>Projects Archive</h2>
+  </div>
+
+  <p class="page-intro">
+    A complete collection of my work, experiments, and production systems.
+  </p>
+
+  <!-- Projects Grid -->
+  <div class="projects-grid">
+
+    <article class="project-card" *ngFor="let project of projects" [routerLink]="['/allprojects', project.id]" routerLinkActive="active" >
+
+      <!-- Status -->
+      <div class="project-status">
+        {{ project.status }}
+      </div>
+
+      <!-- Title -->
+      <h3>{{ project.title }}</h3>
+
+      <!-- Description -->
+      <p class="project-description">
+        {{ project.description }}
+      </p>
+
+      <!-- Tech Stack -->
+      <div class="tech-stack">
+        <span *ngFor="let tech of project.tech">
+          {{ tech }}
+        </span>
+      </div>
+
+      <!-- Architecture -->
+      <div class="architecture-box" *ngIf="project.architecture?.length">
+
+        <h4 class="architecture-title">Architecture</h4>
+
+        <div class="architecture-lines">
+          <div *ngFor="let line of project.architecture">
+            {{ line }}
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Links -->
+      <div class="project-links" *ngIf="project.link || project.github">
+
+        <a
+          *ngIf="project.link"
+          class="project-link"
+          [href]="project.link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Live / Demo →
+        </a>
+
+        <a
+          *ngIf="project.github"
+          class="project-link secondary"
+          [href]="project.github"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Source Code →
+        </a>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>

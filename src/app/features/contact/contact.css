@@ -1,0 +1,79 @@
+.contact-section {
+  padding: 140px 8%;
+}
+
+.contact-box {
+  background: linear-gradient(
+    135deg,
+    rgba(17, 28, 52, 0.95),
+    rgba(8, 14, 30, 0.95)
+  );
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 32px;
+  padding: 80px;
+  text-align: center;
+}
+
+.contact-box span {
+  color: var(--primary);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.contact-box h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 3.5rem;
+  margin: 20px 0;
+}
+
+.contact-box p {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.terminal-contact {
+  width: fit-content;
+  margin: 0 auto 40px;
+  background: rgba(0,0,0,0.4);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 18px;
+  padding: 18px 22px;
+}
+
+.terminal-contact p {
+  color: var(--cyan);
+  font-family: monospace;
+}
+
+.contact-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.contact-actions a {
+  text-decoration: none;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: 0.3s ease;
+}
+
+.contact-actions a:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.copy-button {
+  padding: 10px 15px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
