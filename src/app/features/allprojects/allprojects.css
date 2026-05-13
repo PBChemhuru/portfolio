@@ -88,3 +88,162 @@
 .project-link.secondary:hover {
   color: var(--primary);
 }
+
+/* =========================
+   APP SHELL
+========================= */
+
+.app-shell {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.background-wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+}
+
+.grid-overlay {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  opacity: 0.4;
+}
+
+.ambient-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.25;
+}
+
+.ambient-glow-1 {
+  top: -200px;
+  right: -200px;
+  background: radial-gradient(circle, var(--primary), transparent 70%);
+}
+
+.ambient-glow-2 {
+  bottom: -250px;
+  left: -200px;
+  background: radial-gradient(circle, var(--cyan), transparent 70%);
+}
+
+.noise-texture {
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  pointer-events: none;
+}
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--primary), var(--cyan));
+  z-index: 9999;
+}
+
+.main-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 90px;
+}
+
+.bg-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.cursor-glow {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(77,163,255,0.15), transparent 70%);
+  transform: translate(-50%, -50%);
+  mix-blend-mode: screen;
+}
+
+.btn-primary,
+.btn-secondary {
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 14px;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 0 35px rgba(77,163,255,0.25);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  background: var(--primary-light);
+}
+
+.btn-secondary {
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+  color: white;
+}
+
+.btn-secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.scroll-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  width: 48px;
+  height: 48px;
+
+  border-radius: 14px;
+
+  background: rgba(17, 28, 52, 0.8);
+  color: white;
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  z-index: 999999;
+
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.3s ease;
+}
+
+.scroll-top.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .ambient-glow {
+    width: 400px;
+    height: 400px;
+    filter: blur(90px);
+  }
+
+  .main-content {
+    padding-top: 80px;
+  }
+}

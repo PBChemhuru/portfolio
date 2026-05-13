@@ -10,10 +10,6 @@
   overflow-x: hidden;
 }
 
-/* =========================
-   BACKGROUND SYSTEM
-========================= */
-
 .background-wrapper {
   position: fixed;
   inset: 0;
@@ -21,7 +17,6 @@
   pointer-events: none;
 }
 
-/* grid overlay */
 .grid-overlay {
   position: absolute;
   inset: 0;
@@ -32,7 +27,6 @@
   opacity: 0.4;
 }
 
-/* ambient glow */
 .ambient-glow {
   position: absolute;
   width: 600px;
@@ -54,17 +48,12 @@
   background: radial-gradient(circle, var(--cyan), transparent 70%);
 }
 
-/* noise */
 .noise-texture {
   position: absolute;
   inset: 0;
   opacity: 0.04;
   pointer-events: none;
 }
-
-/* =========================
-   SCROLL PROGRESS
-========================= */
 
 .scroll-progress {
   position: fixed;
@@ -76,17 +65,12 @@
   z-index: 9999;
 }
 
-/* =========================
-   MAIN CONTENT WRAPPER
-========================= */
-
 .main-content {
   position: relative;
   z-index: 1;
   padding-top: 90px;
 }
 
-/* background helper layers */
 .bg-grid {
   position: absolute;
   inset: 0;
@@ -103,10 +87,6 @@
   transform: translate(-50%, -50%);
   mix-blend-mode: screen;
 }
-
-/* =========================
-   BUTTONS (MOVE LATER IF NEEDED)
-========================= */
 
 .btn-primary,
 .btn-secondary {
@@ -164,11 +144,6 @@
   opacity: 1;
   transform: translateY(0);
 }
-
-
-/* =========================
-   RESPONSIVE ONLY FOR LAYOUT ELEMENTS
-========================= */
 
 @media (max-width: 768px) {
   .ambient-glow {

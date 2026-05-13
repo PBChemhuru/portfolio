@@ -1,61 +1,107 @@
-<article class="project-card">
+<div class="appshell">
+  <div class="background-wrapper">
+    <div class="grid-overlay"></div>
 
-      <!-- Status -->
-      <div class="project-status">
-        {{ project?.status }}
+    <div class="ambient-glow ambient-glow-1"></div>
+    <div class="ambient-glow ambient-glow-2"></div>
+
+    <div class="noise-texture"></div>
+  </div>
+  <div class="scroll-progress"></div>
+  <app-navbar></app-navbar>
+
+  <main class="main-content">
+    <div class="bg-grid"></div>
+    <div class="cursor-glow"></div>
+
+    <article class="project-detail-card">
+      <div class="project-header">
+        <div class="project-status">
+          {{ project?.status }}
+        </div>
+
+        <h1 class="project-title">
+          {{ project?.title }}
+        </h1>
       </div>
 
-      <!-- Title -->
-      <h3>{{ project?.title }}</h3>
+      <!-- OVERVIEW -->
+      <section class="project-section">
+        <h3 class="section-label">Overview</h3>
 
-      <!-- Description -->
-      <p class="project-description">
-        {{ project?.description }}
-      </p>
+        <p class="project-description">
+          {{ project?.description }}
+        </p>
+      </section>
 
-      <!-- Tech Stack -->
-      <div class="tech-stack">
-        <span *ngFor="let tech of project.tech">
-          {{ tech }}
-        </span>
-      </div>
+      <!-- PROBLEM -->
+      <section class="project-section" *ngIf="project?.projectproblem">
+        <h3 class="section-label">Problem</h3>
 
-      <!-- Architecture -->
-      <div class="architecture-box" *ngIf="project.architecture?.length">
+        <p class="project-text">
+          {{ project?.projectproblem }}
+        </p>
+      </section>
 
-        <h4 class="architecture-title">Architecture</h4>
+      <!-- SOLUTION -->
+      <section class="project-section" *ngIf="project?.solution">
+        <h3 class="section-label">Solution</h3>
 
-        <div class="architecture-lines">
-          <div *ngFor="let line of project.architecture">
+        <p class="project-text">
+          {{ project?.solution }}
+        </p>
+      </section>
+
+      <!-- TECH -->
+      <section class="project-section">
+        <h3 class="section-label">Tech Stack</h3>
+
+        <div class="tech-stack">
+          <span *ngFor="let tech of project?.tech || []">
+            {{ tech }}
+          </span>
+        </div>
+      </section>
+
+      <!-- ARCHITECTURE -->
+      <section class="project-section" *ngIf="project?.architecture?.length">
+        <h3 class="section-label">Architecture</h3>
+
+        <div class="architecture-box">
+          <div *ngFor="let line of project?.architecture" class="architecture-line">
             {{ line }}
           </div>
         </div>
+      </section>
 
-      </div>
+      <!-- IMAGES -->
+      <section class="project-section" *ngIf="project?.images?.length">
+        <h3 class="section-label">Project Screens</h3>
 
-      <!-- Links -->
-      <div class="project-links" *ngIf="project.link || project.github">
+        <div class="project-images">
+          <img *ngFor="let image of project?.images" [src]="image" alt="Project screenshot" />
+        </div>
+      </section>
 
-        <a
-          *ngIf="project.link"
-          class="project-link"
-          [href]="project?.link"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Live / Demo →
+      <!-- LINKS -->
+      <section class="project-links" *ngIf="project?.live || project?.github">
+        <a *ngIf="project?.live" class="project-link" [href]="project?.live" target="_blank">
+          Live Demo →
         </a>
 
         <a
-          *ngIf="project.github"
+          *ngIf="project?.github"
           class="project-link secondary"
           [href]="project?.github"
           target="_blank"
-          rel="noopener noreferrer"
         >
           Source Code →
         </a>
-
-      </div>
-
+      </section>
     </article>
+  </main>
+
+  <!-- Footer -->
+  <app-footer></app-footer>
+  <button class="scroll-top show" [class.show]="showScrollTop" (click)="scrollToTop()">↑</button>
+</div>

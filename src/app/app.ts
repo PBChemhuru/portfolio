@@ -4,7 +4,7 @@ import { Mainlayout } from "./core/mainlayout/mainlayout";
 
 @Component({
   selector: 'app-root',
-  imports: [Mainlayout, RouterOutlet],
+  imports: [ RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

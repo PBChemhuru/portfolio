@@ -1,3 +1,19 @@
+<div class="appshell">
+  <div class="background-wrapper">
+    <div class="grid-overlay"></div>
+
+    <div class="ambient-glow ambient-glow-1"></div>
+    <div class="ambient-glow ambient-glow-2"></div>
+
+    <div class="noise-texture"></div>
+  </div>
+  <div class="scroll-progress"></div>
+  <app-navbar></app-navbar>
+
+  <main class="main-content">
+    <div class="bg-grid"></div>
+    <div class="cursor-glow"></div>
+
 <section class="section">
 
   <!-- Header -->
@@ -8,7 +24,7 @@
 
   <p class="page-intro">
     A complete collection of my work, experiments, and production systems.
-  </p>
+  </p><BR>
 
   <!-- Projects Grid -->
   <div class="projects-grid">
@@ -35,46 +51,14 @@
         </span>
       </div>
 
-      <!-- Architecture -->
-      <div class="architecture-box" *ngIf="project.architecture?.length">
-
-        <h4 class="architecture-title">Architecture</h4>
-
-        <div class="architecture-lines">
-          <div *ngFor="let line of project.architecture">
-            {{ line }}
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Links -->
-      <div class="project-links" *ngIf="project.link || project.github">
-
-        <a
-          *ngIf="project.link"
-          class="project-link"
-          [href]="project.link"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Live / Demo →
-        </a>
-
-        <a
-          *ngIf="project.github"
-          class="project-link secondary"
-          [href]="project.github"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Source Code →
-        </a>
-
-      </div>
-
     </article>
 
   </div>
 
 </section>
+  </main>
+
+  <!-- Footer -->
+  <app-footer></app-footer>
+  <button class="scroll-top show" [class.show]="showScrollTop" (click)="scrollToTop()">↑</button>
+</div>
