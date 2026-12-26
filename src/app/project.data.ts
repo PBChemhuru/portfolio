@@ -46,8 +46,45 @@ export const PROJECTS: Project[] = [
     ],
     featured: true,
   },
+  ```javascript
+{
+  id: 2,
+  title: 'Loan Management System',
+  status: 'COMPLETED',
+  description:
+    'Full-lifecycle microfinance management backend supporting customer onboarding and KYC, configurable loan products, loan application workflows, disbursements, repayment processing, payroll deductions, notifications, and financial reporting.',
+  tech: ['NestJS', 'Prisma ORM', 'PostgreSQL', 'Docker', 'Docker Compose'],
+  architecture: [
+    'NestJS Backend → Prisma ORM → PostgreSQL Database',
+    'Role-Based Access Control and Permission Management',
+    'Loan Application Review and Approval Workflow',
+    'Automated Loan Disbursement and Amortisation Scheduling',
+    'Payment Allocation and Reconciliation Pipeline',
+    'Docker Compose Containerized Deployment',
+  ],
+  github: '',
+  projectproblem:
+    'Microfinance institutions require reliable systems to manage the complete loan lifecycle, from customer onboarding and loan applications to approvals, disbursements, repayments, and financial reporting. Manual processes and fragmented workflows can create operational inefficiencies, inconsistent records, and inadequate oversight of financial transactions.',
+  solution:
+    'Developed a comprehensive microfinance backend that digitizes and manages the entire loan lifecycle. The system supports configurable loan products with multiple interest calculation methods, structured approval workflows, automated amortisation scheduling, flexible payment allocation, payroll processing, and customer payment verification while enforcing strict role-based permissions and segregation of duties.',
+  highlights: [
+    'Implemented customer onboarding and KYC management workflows',
+    'Developed configurable loan products supporting five interest calculation methods',
+    'Built loan application submission, review, and approval workflows',
+    'Implemented loan disbursement with automated amortisation scheduling',
+    'Developed payment allocation logic across penalties, fees, interest, and principal',
+    'Implemented batch payroll processing through CSV uploads',
+    'Built customer payment claim submission and officer verification workflows',
+    'Enforced three-way segregation of duties across loan submission, approval, and disbursement',
+    'Integrated multi-channel notifications through in-app and email delivery',
+    'Developed reporting dashboards for loan and payment monitoring',
+    'Implemented scheduled automation using cron-based jobs',
+    'Containerized application services using Docker Compose for streamlined deployment',
+  ],
+  featured: true,
+},
   {
-    id: 2,
+    id: 3,
     title: 'Afridam AI',
     status: 'LIVE SYSTEM',
     description:
@@ -75,7 +112,7 @@ export const PROJECTS: Project[] = [
     featured: true,
   },
   {
-    id: 3,
+    id: 4,
     title: 'HealthChecks Platform',
     status: 'CASE STUDY',
     description:
@@ -103,7 +140,7 @@ export const PROJECTS: Project[] = [
     featured: true,
   },
   {
-    id: 4,
+    id: 5,
     title: 'MiNVENTORY',
     status: 'CASE STUDY',
     description:
@@ -125,7 +162,7 @@ export const PROJECTS: Project[] = [
     featured: false,
   },
   {
-    id: 5,
+    id: 6,
     title: 'Dinner Dropper',
     status: 'CASE STUDY',
     description:
@@ -146,7 +183,7 @@ export const PROJECTS: Project[] = [
     featured: false,
   },
   {
-    id: 6,
+    id: 7,
     title: 'Rent a Bed',
     status: 'CASE STUDY',
     description:
@@ -167,7 +204,7 @@ export const PROJECTS: Project[] = [
     featured: false,
   },
   {
-    id: 7,
+    id: 8,
     title: 'Sunrise Checklist',
     status: 'LIVE SYSTEM',
     description:
