@@ -46,27 +46,27 @@ export const PROJECTS: Project[] = [
     ],
     featured: true,
   },
-  ```javascript
+
 {
   id: 2,
   title: 'Loan Management System',
-  status: 'COMPLETED',
+  status: 'IN DEVELOPMENT',
   description:
-    'Full-lifecycle microfinance management backend supporting customer onboarding and KYC, configurable loan products, loan application workflows, disbursements, repayment processing, payroll deductions, notifications, and financial reporting.',
-  tech: ['NestJS', 'Prisma ORM', 'PostgreSQL', 'Docker', 'Docker Compose'],
+    'Full-lifecycle microfinance management backend supporting customer onboarding and KYC, configurable loan products, application review workflows, loan disbursements, repayment processing, payroll deductions, notifications, and financial reporting.',
+  tech: ['NestJS', 'Prisma ORM', 'PostgreSQL', 'Docker'],
   architecture: [
     'NestJS Backend → Prisma ORM → PostgreSQL Database',
     'Role-Based Access Control and Permission Management',
-    'Loan Application Review and Approval Workflow',
+    'Loan Application Submission and Approval Workflow',
     'Automated Loan Disbursement and Amortisation Scheduling',
-    'Payment Allocation and Reconciliation Pipeline',
+    'Payment Allocation across Penalties, Fees, Interest and Principal',
+    'CSV-Based Batch Payroll Processing',
     'Docker Compose Containerized Deployment',
   ],
-  github: '',
   projectproblem:
     'Microfinance institutions require reliable systems to manage the complete loan lifecycle, from customer onboarding and loan applications to approvals, disbursements, repayments, and financial reporting. Manual processes and fragmented workflows can create operational inefficiencies, inconsistent records, and inadequate oversight of financial transactions.',
   solution:
-    'Developed a comprehensive microfinance backend that digitizes and manages the entire loan lifecycle. The system supports configurable loan products with multiple interest calculation methods, structured approval workflows, automated amortisation scheduling, flexible payment allocation, payroll processing, and customer payment verification while enforcing strict role-based permissions and segregation of duties.',
+    'Developed a comprehensive microfinance backend that digitizes and manages the entire loan lifecycle. The system supports configurable loan products with five interest calculation methods, structured approval workflows, automated amortisation scheduling, flexible payment allocation, batch payroll processing, and customer payment verification while enforcing role-based permissions and strict segregation of duties.',
   highlights: [
     'Implemented customer onboarding and KYC management workflows',
     'Developed configurable loan products supporting five interest calculation methods',
@@ -78,11 +78,11 @@ export const PROJECTS: Project[] = [
     'Enforced three-way segregation of duties across loan submission, approval, and disbursement',
     'Integrated multi-channel notifications through in-app and email delivery',
     'Developed reporting dashboards for loan and payment monitoring',
-    'Implemented scheduled automation using cron-based jobs',
-    'Containerized application services using Docker Compose for streamlined deployment',
+    'Containerized application services using Docker Compose',
   ],
   featured: true,
 },
+
   {
     id: 3,
     title: 'Afridam AI',
