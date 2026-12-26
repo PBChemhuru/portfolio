@@ -134,7 +134,7 @@ export const PROJECTS: Project[] = [
       'Developed modular Angular frontend integrated with .NET backend services',
       'Focused on scalable and maintainable healthcare workflow design',
     ],
-    featured: true,
+    featured: false,
   },
   {
     id: 5,
